@@ -50,7 +50,7 @@ const Statistics = () => {
           {/* Box start */}
           <div 
             className='p-4 rounded-lg transition-all bg-accent/10 hover:bg-accent/50
-            shadow-lg'
+            shadow-lg hover:-translate-y-0.5 hover:shadow-xl'
           >
             <h4 className='text-tmuted text-left'>Total Customers</h4>
             <div className='mt-2 lg:flex items-center justify-between gap-4'>
@@ -62,7 +62,7 @@ const Statistics = () => {
           {/* Box start */}
           <div 
             className='p-4 rounded-lg transition-all bg-primary/10 hover:bg-primary/5
-            shadow-lg'
+            shadow-lg hover:-translate-y-0.5 hover:shadow-xl'
           >
             <h4 className='text-tmuted text-left'>Total Revenue</h4>
             <div className='mt-2 lg:flex items-center justify-between gap-4'>
@@ -74,7 +74,7 @@ const Statistics = () => {
           {/* Box start */}
           <div 
             className='p-4 rounded-lg transition-all bg-green-300/10 hover:bg-green-300/5
-            shadow-lg'
+            shadow-lg hover:-translate-y-0.5 hover:shadow-xl'
           >
             <h4 className='text-tmuted text-left'>Total Income</h4>
             <div className='mt-2 lg:flex items-center justify-between gap-4'>
